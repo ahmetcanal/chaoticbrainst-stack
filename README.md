@@ -6,17 +6,17 @@
 
 ## Şu anda geliştirdiklerim
 
-### [Nitorel Surf](https://github.com/chaoticbrainst-stack/nitorel-surf) · Araştırma tarayıcısı
+### [Nitorel Surf](https://github.com/ahmetcanal/nitorel-surf) · Araştırma tarayıcısı
 
 Sekmeyi kapat, kaynak sende kalsın. Web’den okuduklarını kaynak bağlantısıyla kaydet, koleksiyonlara ayır veya Markdown’a çıkar.
 
-[Açık kaynak depo](https://github.com/chaoticbrainst-stack/nitorel-surf) · [Linux ve Windows kurulumu](https://nitorel.surf/#kurulum)
+[Açık kaynak depo](https://github.com/ahmetcanal/nitorel-surf) · [Linux ve Windows kurulumu](https://nitorel.surf/#kurulum)
 
-### [Nitorel Locus](https://github.com/chaoticbrainst-stack/nitorel-locus) · Omarchy komuta merkezi
+### [Nitorel Locus](https://github.com/ahmetcanal/nitorel-locus) · Omarchy komuta merkezi
 
 Omarchy’de çalışma alanı değiştir, uygulama aç, not yakala. Masaüstündeki yerel gezinme için Nitorel hesabı gerekmez.
 
-[Açık kaynak depo](https://github.com/chaoticbrainst-stack/nitorel-locus) · [İmzalı Linux paketi](https://github.com/chaoticbrainst-stack/nitorel-locus/releases/latest)
+[Açık kaynak depo](https://github.com/ahmetcanal/nitorel-locus) · [İmzalı Linux paketi](https://github.com/ahmetcanal/nitorel-locus/releases/latest)
 
 ### [Nitorel](https://nitorel.com/) · Kişisel bilgi yönetimi
 
